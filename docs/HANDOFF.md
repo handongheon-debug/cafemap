@@ -12,7 +12,8 @@
 
 - [ ] **GitHub 저장소 만들고 한 번에 올리기**
   - 제안 이름: `laptop-cafe-map` (비공개, 기본 브랜치 `main`)
-  - 막힌 이유: 이 컴퓨터에 GitHub CLI(`gh`)가 없고 GitHub 로그인이 안 되어 있음.
+  - 막힌 이유: 이 컴퓨터에 GitHub CLI(`gh`)가 없어서 저장소를 만들 수 없음. Git 로그인(`handongheon-debug`)은 되어 있음.
+  - 원격 `origin`은 이미 `https://github.com/handongheon-debug/laptop-cafe-map.git`으로 등록해 둠 → 웹에서 저장소만 만들고 `git push -u origin main` 하면 끝.
   - 방법 A (CLI)
     1. GitHub CLI 설치: `winget install --id GitHub.cli` → 터미널 재시작
     2. `gh auth login` → GitHub.com → HTTPS → 브라우저로 로그인
