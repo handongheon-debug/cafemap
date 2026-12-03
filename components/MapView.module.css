@@ -1,0 +1,57 @@
+.layout {
+  display: flex;
+  height: 100dvh;
+}
+
+.panel {
+  flex: 0 0 320px;
+  padding: 24px 20px;
+  border-right: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.count {
+  margin: 8px 0 0;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.mapArea {
+  flex: 1;
+  min-width: 0;
+}
+
+@media (max-width: 767px) {
+  .layout {
+    flex-direction: column;
+  }
+
+  .panel {
+    flex: 0 0 56px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 16px;
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .title {
+    font-size: 17px;
+  }
+
+  .count {
+    margin: 0;
+  }
+
+  .mapArea {
+    flex: 1;
+    min-height: 0;
+  }
+}
