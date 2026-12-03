@@ -21,3 +21,10 @@ desktop.ini
 .vscode/
 .idea/
 *.log
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# superpowers workspace
+.superpowers/
